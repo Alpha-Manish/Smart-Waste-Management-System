@@ -101,6 +101,12 @@ export default function Login() {
             </div>
           </div>
 
+          <div className="text-right text-sm">
+            <Link to="/reset-password" className="font-medium text-emerald-600 hover:text-emerald-500">
+              Forgot password?
+            </Link>
+          </div>
+
           <div>
             <button
               type="submit"

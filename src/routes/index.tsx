@@ -8,6 +8,7 @@ import { AdminRoute } from '../components/AdminRoute';
 
 // Lazy loaded page components
 const Login = lazy(() => import('../pages/Login'));
+const ResetPassword = lazy(() => import('../pages/ResetPassword'));
 const Register = lazy(() => import('../pages/Register'));
 const Unauthorized = lazy(() => import('../pages/Unauthorized'));
 const LandingPage = lazy(() => import('../pages/LandingPage'));
@@ -52,6 +53,14 @@ export const AppRoutes = () => {
       element: (
         <Suspense fallback={<PageLoader />}>
           <Login />
+        </Suspense>
+      ),
+    },
+    {
+      path: '/reset-password',
+      element: (
+        <Suspense fallback={<PageLoader />}>
+          <ResetPassword />
         </Suspense>
       ),
     },
